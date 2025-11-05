@@ -1,0 +1,42 @@
+body{
+  font-family: 'Roboto', sans-serif;
+}
+
+.box{
+  width: 850px;
+  height: 550px;
+  margin: auto;
+  margin-top: 80px;
+  background-color: #2A5D5A;
+  padding-top: 20px;
+}
+
+header {
+  background-color: rgb(42, 8, 8);
+  color: #fff;
+  width: 300px;
+  padding: 10px 15px 10px 15px;
+  margin: auto;
+}
+
+h1{
+  margin: 0;
+}
+
+main {
+  background-color: black;
+  border: red 5px solid;
+  width: 540px;
+  height: 350px;
+  margin: auto;
+  margin-top: 30px;
+}
+
+p {
+  background-color: #1FE8B7;
+  margin: 15px 28px 15px 28px;
+  padding: 29px;
+  font-weight: bold;
+  font-size: 13px;
+}
+
